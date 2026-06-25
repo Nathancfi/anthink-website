@@ -1,19 +1,149 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>AnthInk</title>
-</head>
-<body>
-  <h1>Welcome to AnthInk!</h1>
-  <p>Hello! Ako si Nathan Mhel M. At-at.</p>
-  <p>Kini akong unang personal website sa GitHub.</p>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnthInk | Creative Studio</title>
 
-  <h2>About Me</h2>
-  <ul>
-    <li>🎓 Grade 10 Student</li>
-    <li>💻 Learning HTML and Coding</li>
-    <li>🎨 Interested in Tattoo Art</li>
-    <li>🐠 Fish Keeping Hobbyist</li>
-  </ul>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    color:#222;
+    line-height:1.6;
+}
+
+header{
+    background:#111;
+    color:#fff;
+    padding:18px;
+    text-align:center;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.hero{
+    background:#222;
+    color:#fff;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 24px;
+    background:#0077ff;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>AnthInk</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Creative Designs & Custom Art</h1>
+    <p>Welcome to AnthInk. We create original artwork and personalized designs.</p>
+    <a class="btn" href="#contact">Contact Us</a>
+</section>
+
+<section class="container" id="about">
+    <h2>About Us</h2>
+    <p>
+        AnthInk is dedicated to creativity, quality, and customer satisfaction.
+        We focus on producing unique artwork and professional designs.
+    </p>
+</section>
+
+<section class="container" id="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🎨 Custom Design</h3>
+            <p>Personalized creative artwork based on your ideas.</p>
+        </div>
+
+        <div class="card">
+            <h3>🖋️ Art Portfolio</h3>
+            <p>Showcase of original designs and creative projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>💡 Consultation</h3>
+            <p>Discuss concepts and ideas for future projects.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="contact">
+    <h2>Contact</h2>
+
+    <p>📧 Email: your@email.com</p>
+    <p>📱 Phone: 09XXXXXXXXX</p>
+    <p>📍 Location: Dauin, Negros Oriental</p>
+</section>
+
+<footer>
+    © 2026 AnthInk. All rights reserved.
+</footer>
+
 </body>
 </html>
